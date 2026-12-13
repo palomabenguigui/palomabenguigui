@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Paloma 👋
 
-<!--
-**palomabenguigui/palomabenguigui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Technology Management student at Bar-Ilan University**, working at the intersection of data, operations and AI.
 
-Here are some ideas to get you started:
+I'm originally from Spain and live in Israel. I work in **Spanish, Hebrew and English**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔎 What I'm working on
+
+**[Israel's Public Transport: When and Where Does It Run?](https://github.com/palomabenguigui/israel-public-transport-analysis)**
+SQL analysis of 15.5M scheduled stop times from the Ministry of Transport's official GTFS feed, with an [interactive Tableau dashboard](https://public.tableau.com/views/IsraelPublicTransportAnalysis/Dashboard1).
+Some findings: Tel Aviv keeps 0.2% of its weekday service during Shabbat while Nazareth keeps 39.5%, and Jerusalem has twice Tel Aviv's late-night service.
+
+### 🛠️ Tools
+
+`SQL` · `DuckDB` · `Tableau` · `Python` · `Git / GitHub`
+
+### 🎓 Background
+
+- B.Sc. Technology Management, Bar-Ilan University (2024 – present)
+- Coursework in data science, AI/ML, operations and project management
+
+### 📫 Get in touch
+
+Open to **student positions and junior roles** in data, operations and AI, in Israel and Spain.
+
+
+- Email: palomabenguigui@gmail.com
