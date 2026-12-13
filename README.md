@@ -53,5 +53,4 @@ Spanish (native) · Hebrew (advanced) · English (advanced)
 
 Open to **student positions and junior roles** in data, operations, AI and project management, in Israel and Spain.
 
-- LinkedIn: [your-profile](https://www.linkedin.com/in/YOUR-PROFILE)
-- Email: your.email@example.com
+- Email: palomabenguigui@gmail.com
